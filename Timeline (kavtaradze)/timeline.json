@@ -1,0 +1,175 @@
+{
+  "title": {
+    "media": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/NGC_4414_%28NASA-med%29.jpg",
+      "caption": "გალაქტიკა NGC 4414 — ჰაბლის ტელესკოპის ფოტო.",
+      "credit": "NASA / ESA / Wikimedia Commons"
+    },
+    "text": {
+      "headline": "კოსმოსის ათვისების ისტორია<br/>1957 - 2021",
+      "text": "<p>ინტერაქტიული მოგზაურობა პირველი ხელოვნური თანამგზავრიდან ღრმა კოსმოსის თანამედროვე კვლევებამდე.</p>"
+    }
+  },
+  "events": [
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sputnik_asm.jpg",
+        "caption": "სპუტნიკ-1 — დედამიწის პირველი ხელოვნური თანამგზავრი.",
+        "credit": "NASA / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1957",
+        "month": "10",
+        "day": "4"
+      },
+      "text": {
+        "headline": "სპუტნიკ-1-ის გაშვება",
+        "text": "<p>საბჭოთა კავშირმა ორბიტაზე გაუშვა დედამიწის პირველი ხელოვნური თანამგზავრი, რითაც დაიწყო კოსმოსური ეპოქა.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Yuri_Gagarin_%281961%29_-_Restoration.jpg",
+        "caption": "იური გაგარინი — პირველი ადამიანი კოსმოსში.",
+        "credit": "Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1961",
+        "month": "4",
+        "day": "12"
+      },
+      "text": {
+        "headline": "პირველი ადამიანი კოსმოსში",
+        "text": "<p>იური გაგარინმა ხომალდით „ვოსტოკ-1“ დედამიწას გარშემო შემოუფრინა და 108 წუთი გაატარა კოსმოსში.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://youtu.be/cwZb2mqId0A",
+        "caption": "აპოლო 11-ის მთვარეზე დაშვება (1969).",
+        "credit": "YouTube"
+      },
+      "start_date": {
+        "year": "1969",
+        "month": "7",
+        "day": "20"
+      },
+      "text": {
+        "headline": "აპოლო 11 — მთვარეზე დაშვება",
+        "text": "<p>ნილ არმსტრონგი და ბაზ ოლდრინი გახდნენ პირველი ადამიანები, ვინც ფეხი დადგა მთვარის ზედაპირზე.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Voyager_spacecraft_model.png",
+        "caption": "კოსმოსური აპარატი Voyager.",
+        "credit": "NASA / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1977",
+        "month": "9",
+        "day": "5"
+      },
+      "text": {
+        "headline": "Voyager 1-ის გაშვება",
+        "text": "<p>NASA-მ გაუშვა Voyager 1, რომელიც დღემდე ყველაზე შორს მყოფი ადამიანის მიერ შექმნილი ობიექტია და ვარსკვლავთშორის სივრცეში მოძრაობს.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/HST-SM4.jpeg",
+        "caption": "ჰაბლის კოსმოსური ტელესკოპი ორბიტაზე.",
+        "credit": "NASA / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1990",
+        "month": "4",
+        "day": "24"
+      },
+      "text": {
+        "headline": "ჰაბლის კოსმოსური ტელესკოპი",
+        "text": "<p>ჰაბლის ტელესკოპმა კაცობრიობას სამყაროს ყველაზე მკაფიო და შორეული ფოტოები აჩვენა და რადიკალურად შეცვალა ასტრონომია.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/International_Space_Station_after_undocking_of_STS-132.jpg",
+        "caption": "საერთაშორისო კოსმოსური სადგური (ISS).",
+        "credit": "NASA / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1998",
+        "month": "11",
+        "day": "20"
+      },
+      "text": {
+        "headline": "საერთაშორისო კოსმოსური სადგური (ISS)",
+        "text": "<p>ორბიტაზე ISS-ის პირველი მოდული გავიდა. სადგური უკვე ორ ათწლეულზე მეტია ადამიანების მუდმივი კოსმოსური ლაბორატორიაა.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg",
+        "caption": "მარსმავალი Curiosity-ს სელფი მარსზე.",
+        "credit": "NASA / JPL-Caltech / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "2012",
+        "month": "8",
+        "day": "6"
+      },
+      "text": {
+        "headline": "Curiosity-ს დაშვება მარსზე",
+        "text": "<p>NASA-ს მარსმავალი Curiosity დაეშვა გეილის კრატერში და დაამტკიცა, რომ უძველეს მარსზე სიცოცხლისთვის ხელსაყრელი პირობები არსებობდა.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://youtu.be/sX1Y2JMK6g8",
+        "caption": "Falcon Heavy-ს გაშვება და რაკეტის დაბრუნება.",
+        "credit": "YouTube"
+      },
+      "start_date": {
+        "year": "2015",
+        "month": "12",
+        "day": "21"
+      },
+      "text": {
+        "headline": "SpaceX-ის მრავალჯერადი რაკეტა",
+        "text": "<p>SpaceX-მა პირველად მოახერხა ორბიტული რაკეტის პირველი საფეხურის (Falcon 9) უსაფრთხოდ დაბრუნება დედამიწაზე, რამაც კოსმოსური ფრენები მკვეთრად გააიაფა.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Black_hole_-_Messier_87_crop_max_res.jpg",
+        "caption": "შავი ხვრელის პირველი ფოტო (M87*).",
+        "credit": "Event Horizon Telescope Collaboration / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "2019",
+        "month": "4",
+        "day": "10"
+      },
+      "text": {
+        "headline": "შავი ხვრელის პირველი ფოტო",
+        "text": "<p>Event Horizon Telescope-ის პროექტმა გამოაქვეყნა გალაქტიკა M87-ის ცენტრში მდებარე სუპერმასიური შავი ხვრელის პირველი პირდაპირი გამოსახულება.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://youtu.be/4czjS9h4Fpg",
+        "caption": "ჯეიმს უების კოსმოსური ტელესკოპის გაშვება.",
+        "credit": "YouTube"
+      },
+      "start_date": {
+        "year": "2021",
+        "month": "12",
+        "day": "25"
+      },
+      "text": {
+        "headline": "ჯეიმს უების ტელესკოპი (JWST)",
+        "text": "<p>კაცობრიობის ყველაზე მძლავრი ინფრაწითელი კოსმოსური ტელესკოპი გაეშვა, რათა შეესწავლა სამყაროს უძველესი გალაქტიკები და ეგზოპლანეტების ატმოსფეროები.</p>"
+      }
+    }
+  ]
+}
